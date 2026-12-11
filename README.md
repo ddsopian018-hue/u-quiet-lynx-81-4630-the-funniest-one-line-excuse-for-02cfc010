@@ -6,6 +6,8 @@
 
 A dry one-line excuse for being late — twenty minutes in the driveway rehearsing the apology — written by a tiny Node program to entry.txt.
 
+This entry is a single self-owning excuse: the speaker was punctual, then sabotaged himself by practicing spontaneity in the driveway. The humor comes from that contradiction — an apology polished until it sounds fake, delivered late because of the polishing. It needs no setup, no props, and no explanation beyond the line itself.
+
 ## Run it
 
 ```sh
