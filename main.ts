@@ -1,9 +1,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/* One-line excuse: a vivid domestic scene with the punchline saved for last. */
+/* v2 changed hinge: dry, specific, human confession; the apology rehearses itself. */
 const line =
-  "Sorry I'm late — my Roomba stole my left shoe, wore it better than me, and hired a tiny lawyer for custody.";
+  "Sorry, I left on time, then sat in the driveway 20 minutes rehearsing my apology so it wouldn't sound rehearsed.";
 
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outputDir, { recursive: true });
